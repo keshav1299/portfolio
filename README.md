@@ -1,8 +1,8 @@
-# Keshav's portfolio
+# Keshav Vyas portfolio
 
-Static site for GitHub Pages. There is no build step.
+Static site on GitHub Pages: https://keshav1299.github.io/portfolio/
 
 - `index.html` is the portfolio page
-- `expedia/index.html` is the Expedia × Credit One × Skeps checkout prototype (mock data only)
-
-To publish: push to a repo named `<username>.github.io`, or turn on Pages in Settings > Pages (branch `main`, folder `/`).
+- `expedia/` is the Expedia × Credit One × Skeps checkout prototype (mock data only)
+- `Keshav_Vyas_Resume.pdf` is the downloadable resume
+- `og.png` and `favicon.svg` are the link preview image and tab icon
