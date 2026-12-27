@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Keshav | Product Manager, Lending &amp; Fintech</title>
-<meta name="description" content="Keshav, Product Manager at Skeps. Loan origination, embedded card financing, applied AI, API integrations and prototypes.">
+<title>Keshav Vyas | Product Manager, Risk &amp; Lending</title>
+<meta name="description" content="Keshav Vyas, Product Manager at Skeps. Lending, credit decisioning, AI agents, embedded card financing and prototypes. Previously Spinny, Habitat and SBN Technologies.">
 <style>
   :root{
     --bg:#0c0f1a; --panel:#131829; --line:#232a42; --ink:#e8ebf5; --muted:#9aa3c0;
@@ -19,25 +19,31 @@
   nav{position:sticky;top:0;z-index:10;background:rgba(12,15,26,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;justify-content:space-between;align-items:center;height:64px}
   nav b{font-size:18px;letter-spacing:-.3px}
-  nav .links{display:flex;gap:22px;font-size:14px}
+  nav .links{display:flex;gap:20px;font-size:14px}
   nav .links a{color:var(--muted)}
   nav .links a:hover{color:var(--ink);text-decoration:none}
-  @media(max-width:640px){nav .links{gap:14px;font-size:13px}}
+  @media(max-width:720px){nav .links{gap:12px;font-size:12px}nav b{font-size:15px}}
 
-  .hero{padding:96px 0 72px}
+  .hero{padding:88px 0 56px}
   .eyebrow{color:var(--accent2);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase}
   h1{font-size:clamp(34px,5.5vw,56px);line-height:1.1;margin:14px 0 20px;letter-spacing:-1.2px}
   h1 span{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
-  .lead{font-size:19px;color:var(--muted);max-width:680px}
+  .lead{font-size:19px;color:var(--muted);max-width:720px}
   .cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
   .btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;font-size:15px}
   .btn.p{background:var(--accent);color:#fff}
   .btn.s{border:1px solid var(--line);color:var(--ink)}
   .btn:hover{text-decoration:none;opacity:.9}
 
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+  @media(max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .stat b{display:block;font-size:28px;letter-spacing:-.6px;background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .stat span{color:var(--muted);font-size:13.5px}
+
   section{padding:64px 0;border-top:1px solid var(--line)}
   h2{font-size:30px;letter-spacing:-.6px;margin:0 0 8px}
-  .sub{color:var(--muted);margin:0 0 32px}
+  .sub{color:var(--muted);margin:0 0 32px;max-width:820px}
 
   .featured{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:30px;align-items:center}
   @media(max-width:860px){.featured{grid-template-columns:1fr}}
@@ -46,6 +52,9 @@
   .featured h3{font-size:24px;margin:8px 0 10px}
   .featured ul{padding-left:18px;color:var(--muted);margin:12px 0 20px}
   .featured li{margin:4px 0}
+  .result{display:flex;gap:18px;flex-wrap:wrap;margin:14px 0 4px}
+  .result div{font-size:13px;color:var(--muted)}
+  .result b{display:block;font-size:22px;color:var(--ink)}
   .mock{border-radius:14px;overflow:hidden;border:1px solid var(--line);background:#fff;color:#191E3B;font-size:12px}
   .mock .bar{background:#111;color:#FDDB32;font-weight:700;padding:6px 10px;font-size:10px}
   .mock .hd{padding:10px 14px;border-bottom:1px solid #DFE0E4;font-weight:600;font-size:15px}
@@ -59,11 +68,28 @@
   .card h3{font-size:18px;margin:6px 0 10px;letter-spacing:-.2px}
   .card .row{font-size:14px;color:var(--muted);margin:6px 0}
   .card .row b{color:var(--ink);font-weight:600}
+  .card .row.win{color:var(--accent2)}
+  .card .row.win b{color:var(--accent2)}
+  .co{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px;margin:0 0 6px}
+  .co h2{margin:0}
+  .co span{color:var(--muted);font-size:14px}
+
+  .timeline{border-left:2px solid var(--line);margin-left:6px}
+  .job{position:relative;padding:0 0 30px 26px}
+  .job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--bg)}
+  .job h3{margin:0;font-size:18px}
+  .job .meta{color:var(--muted);font-size:14px;margin:2px 0 8px}
+  .job ul{margin:0;padding-left:18px;color:var(--muted);font-size:14.5px}
+  .job li{margin:4px 0}
 
   .skills{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
   .skill{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px}
   .skill b{display:block;margin-bottom:6px}
   .skill span{color:var(--muted);font-size:14px}
+
+  .pub{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+  .pub h3{margin:6px 0 6px;font-size:18px}
+  .pub p{margin:4px 0;color:var(--muted);font-size:14.5px}
 
   .contact{text-align:center}
   .contact .cta{justify-content:center}
@@ -73,34 +99,45 @@
 <body>
 
 <nav><div class="wrap">
-  <b>Keshav</b>
-  <div class="links"><a href="#work">Prototype</a><a href="#hpa">HomePro</a><a href="#spinny">Spinny</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div>
+  <b>Keshav Vyas</b>
+  <div class="links"><a href="#work">Prototype</a><a href="#skeps">Skeps</a><a href="#spinny">Spinny</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <div class="eyebrow">Product Manager · Skeps</div>
+  <div class="eyebrow">Product Manager · Risk &amp; Lending · Skeps</div>
   <h1>I make complex journeys <span>simple, compliant and fast to ship.</span></h1>
-  <p class="lead">Today I build loan origination products at Skeps: customer journeys, lender and vendor API integrations, and working prototypes that get product, design, engineering and partners agreeing on one thing. Before that, I built sales CRM, showroom and applied AI products at Spinny.</p>
+  <p class="lead">Product Manager with 5+ years building 0-to-1 products and scaling platforms across fintech, AI, consumer tech and SaaS. Today I own lending products at Skeps across the US and Australia, from borrower journeys and underwriting to credit decisioning and partner integrations.</p>
   <div class="cta"><a class="btn p" href="#work">See my work</a><a class="btn s" href="expedia/" target="_blank" rel="noopener">Open live prototype ↗</a></div>
+  <div class="stats">
+    <div class="stat"><b>200K</b><span>applications in 2 months on Expedia checkout with Credit One</span></div>
+    <div class="stat"><b>8% → 35%</b><span>credit approval rate lift for FCC Finance in 3 months</span></div>
+    <div class="stat"><b>60 → 8 min</b><span>merchant underwriting time with AI agents</span></div>
+    <div class="stat"><b>~$18M</b><span>lending portfolio in scope across the US and Australia</span></div>
+  </div>
 </div></header>
 
 <!-- FEATURED PROTOTYPE -->
 <section id="work"><div class="wrap">
   <h2>Featured prototype</h2>
-  <p class="sub">A clickable, end to end journey built to align partners before a line of production code was written.</p>
+  <p class="sub">A clickable, end to end journey that got partners aligned before a line of production code was written.</p>
   <div class="featured">
     <div>
       <span class="tag">Embedded finance</span><span class="tag g">Live prototype</span>
       <h3>Expedia checkout with a Credit One card, powered by Skeps</h3>
-      <p style="color:var(--muted);margin:0">A traveller picks "Credit One Bank credit card" at Expedia checkout, pre-qualifies without a credit score hit, applies, gets a decision and pays for the trip with the new card in the same session.</p>
+      <p style="color:var(--muted);margin:0">A traveller picks "Credit One Bank credit card" at Expedia checkout, pre-qualifies without a credit score hit, applies, gets a decision and pays for the trip with the new card in the same session. In the live product, eligible applicants declined by Wells Fargo get a second-look path.</p>
+      <div class="result">
+        <div><b>200K</b>applications</div>
+        <div><b>140K</b>approvals</div>
+        <div><b>~$10K</b>avg approved limit</div>
+      </div>
+      <p style="font-size:12.5px;color:var(--muted);margin:0 0 4px">First two months after launch.</p>
       <ul>
         <li>Full journey: mobile OTP, SSN last 4 identity prefill, pre-qual offers, a 7 step application, decision and instant card issuance</li>
         <li>Scenario switcher covers prefill match or no match, secured and unsecured offers, and approved, pending, declined and error outcomes</li>
         <li>A built-in API log and "data source" pills show which API field drives every value on screen</li>
-        <li>A Research tab separates confirmed facts from assumptions still to validate</li>
       </ul>
       <a class="btn p" href="expedia/" target="_blank" rel="noopener">Try the prototype ↗</a>
-      <p style="font-size:12px;color:var(--muted);margin-top:12px">Mock data only. Not an Expedia or Credit One product.</p>
+      <p style="font-size:12px;color:var(--muted);margin-top:12px">Prototype uses mock data only.</p>
     </div>
     <div class="mock" aria-hidden="true">
       <div class="bar">SKEPS PROTOTYPE · MOCK DATA</div>
@@ -115,10 +152,37 @@
   </div>
 </div></section>
 
-<!-- HOMEPRO AUSTRALIA -->
-<section id="hpa"><div class="wrap">
-  <h2>HomePro Australia</h2>
-  <p class="sub">Loan origination for an Australian lender, covering dealer-assisted and self-serve journeys, credit bureau and identity integrations, and lender operations.</p>
+<!-- SKEPS -->
+<section id="skeps"><div class="wrap">
+  <div class="co"><h2>Skeps</h2><span>Product Manager, Risk &amp; Lending · Dec 2025 - Present</span></div>
+  <p class="sub">Lending products in the US and Australia: borrower and merchant journeys, underwriting, credit decisioning, partner integrations and payment operations.</p>
+  <div class="grid">
+
+    <div class="card">
+      <span class="tag">AI agents</span><span class="tag g">Underwriting</span>
+      <h3>AI agents for merchant underwriting</h3>
+      <div class="row"><b>What I did:</b> Built and launched AI agents that automate merchant underwriting inside the loan origination workflow.</div>
+      <div class="row win"><b>Result:</b> Turnaround cut from 60 to 8 minutes (87%), so merchants onboard and start offering financing sooner.</div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Credit risk</span>
+      <h3>Approval rate lift for FCC Finance</h3>
+      <div class="row"><b>What I did:</b> Analysed underwriting outcomes and tuned risk rules and decline thresholds, with no change to the borrower journey.</div>
+      <div class="row win"><b>Result:</b> Approval rate up from 8% to 35% (4.4x) within three months, across about 30K applications.</div>
+    </div>
+
+    <div class="card">
+      <span class="tag">0-to-1 launch</span><span class="tag g">Australia</span>
+      <h3>HomePro Australia: Skeps' first international launch</h3>
+      <div class="row"><b>What I did:</b> Took HomePro from discovery to production in four months. Designed the financing journey across 56 dealers and several acquisition channels, evaluated 13+ vendors, and owned requirements, integrations, underwriting workflows and launch.</div>
+      <div class="row"><b>Integrations:</b> Credit bureau, fraud, income verification, e-signature, communications and loan servicing.</div>
+    </div>
+
+  </div>
+
+  <h3 id="hpa" style="font-size:20px;margin:40px 0 6px">Inside the HomePro Australia build</h3>
+  <p class="sub" style="margin-bottom:24px">Selected problems I solved on the platform, covering dealer-assisted and self-serve journeys.</p>
   <div class="grid">
 
     <div class="card">
@@ -134,7 +198,6 @@
       <h3>Bulk signing of credit contracts</h3>
       <div class="row"><b>Problem:</b> Lender users had to sign each credit contract one at a time.</div>
       <div class="row"><b>What I did:</b> Designed a "lender signature pending" queue in the Lender Portal with checkbox-based "Sign All", built on Skeps' in-house ClickWrap signing.</div>
-      <div class="row"><b>Outcome:</b> One action to sign many contracts, plus single-contract signing from the application page.</div>
     </div>
 
     <div class="card">
@@ -169,64 +232,60 @@
 
 <!-- SPINNY -->
 <section id="spinny"><div class="wrap">
-  <h2>Spinny</h2>
-  <p class="sub">India's used car platform. PRDs for the sales CRM, the in-showroom Hub App and customer touchpoints, from first call to car delivery, including three applied AI products.</p>
+  <div class="co"><h2>Spinny</h2><span>Product Manager, Internal Tools · Apr 2025 - Nov 2025</span></div>
+  <p class="sub">India's used car platform. I owned the sales CRM and the Relationship Manager app for nationwide sales, from first call to car delivery, including three applied AI products.</p>
   <div class="grid">
+
+    <div class="card">
+      <span class="tag">Applied AI</span><span class="tag g">LLM</span>
+      <h3>AI-powered sales CRM</h3>
+      <div class="row"><b>What I did:</b> Launched call recording, speech-to-text transcription and LLM-generated call summaries for 253 relationship managers and 180 calling agents.</div>
+      <div class="row win"><b>Result:</b> About 2,400 calls processed a day and a 10% relative lift in lead-to-closure conversion.</div>
+    </div>
 
     <div class="card">
       <span class="tag">Applied AI</span><span class="tag g">GPT-4o</span>
       <h3>Lead Context: a one-screen story of every buyer</h3>
       <div class="row"><b>Problem:</b> A lead's history was scattered across CRM comments, call logs, WhatsApp and bot chats, so agents started calls without context and asked repeat questions.</div>
-      <div class="row"><b>What I specced:</b> Eight context sources (call transcripts, RM notes, finance updates, WhatsApp, browsing events, CRM milestones) feed one store, grouped into topics like Finance, Objections and Preferences. Each new event triggers a small GPT-4o update to a short summary, and the order changes with the lead's stage (ten funnel stages, each with its own call objectives).</div>
-      <div class="row"><b>Bar set:</b> Read API at p95 of 300 ms or less at 500 QPS. Success measured by agent prep time, lead-to-visit conversion and agent NPS.</div>
-    </div>
-
-    <div class="card">
-      <span class="tag">Applied AI</span>
-      <h3>GPT assistant for inside sales agents</h3>
-      <div class="row"><b>Problem:</b> Agents had to open several car pages or search the web to compare variants or explain a feature mid-call.</div>
-      <div class="row"><b>What I specced:</b> A chat panel in the CRM with quick chips for "Compare" and "Explain feature", prompt templates with word limits, per-agent query caps and a 300 character input limit. I costed the token spend before launch.</div>
-      <div class="row"><b>Measured by:</b> Adoption, call handling time and lead-to-visit conversion for calls where agents used it.</div>
-    </div>
-
-    <div class="card">
-      <span class="tag">Applied AI</span><span class="tag g">Voice bot</span>
-      <h3>Humanised calling bot instead of IVR</h3>
-      <div class="row"><b>Problem:</b> IVR qualified only about 7% of marketing leads into sales leads, and agents spent time on routine visit confirmation calls.</div>
-      <div class="row"><b>What I specced:</b> A conversational bot for lead qualification, dormant lead re-engagement and test-drive confirmation, reminders and rescheduling, with handoff to an agent when needed.</div>
-      <div class="row"><b>Rollout:</b> City-level A/B test against IVR, with a target of a 33% uplift in lead qualification.</div>
+      <div class="row"><b>What I specced:</b> Eight context sources (call transcripts, RM notes, finance updates, WhatsApp, browsing events, CRM milestones) feed one store, grouped into topics like Finance, Objections and Preferences. Each new event updates a short summary, and the order changes with the lead's stage, across ten funnel stages.</div>
+      <div class="row"><b>Bar set:</b> Read API at p95 of 300 ms or less at 500 QPS.</div>
     </div>
 
     <div class="card">
       <span class="tag">Revenue</span>
-      <h3>Extended Warranty visibility in the Hub App</h3>
-      <div class="row"><b>Problem:</b> The Extended Warranty attach rate was about 19%, driven almost entirely by sales incentives. Showroom staff had no warranty details to hand while pitching.</div>
-      <div class="row"><b>What I specced:</b> A warranty card and detail sheet on the car page, customer interest captured on the lead, and a required question at each payment step that adds the warranty to the price breakup. Later phases add staff performance cards, push notifications and a leaderboard.</div>
-      <div class="row"><b>Target:</b> A 30%+ attach rate, backed by a revenue impact model.</div>
-    </div>
-
-    <div class="card">
-      <span class="tag">Customer experience</span>
-      <h3>Showroom queue and traffic management</h3>
-      <div class="row"><b>Problem:</b> Waits at the busiest hubs averaged about 25 minutes on weekdays and 40 at weekends, with no visibility of when you would be served.</div>
-      <div class="row"><b>What I proposed:</b> Kiosk check-in with a digital queue, bot calls to confirm the next three customers are present, QR codes to browse live stock and shortlist cars for a test drive while waiting, and QR self-serve FAQs.</div>
-      <div class="row"><b>Aim:</b> Average waits under 10 minutes and higher CSAT.</div>
+      <h3>Extended Warranty attach rate</h3>
+      <div class="row"><b>Problem:</b> Attach rate depended on sales incentives, and showroom staff had no warranty details to hand while pitching.</div>
+      <div class="row"><b>What I did:</b> Added a warranty card and detail sheet on the car page, captured customer interest on the lead, and added a prompt at each payment step that puts the warranty into the price breakup.</div>
+      <div class="row win"><b>Result:</b> Attach rate up from 24.7% to 31.6% (28% relative growth).</div>
     </div>
 
     <div class="card">
       <span class="tag">Operations</span>
       <h3>FASTag activation at delivery</h3>
-      <div class="row"><b>Problem:</b> FASTag activation ran through a Google Form and failed in 20 to 24% of deliveries, leaving buyers paying double tolls.</div>
-      <div class="row"><b>What I specced:</b> An in-app flow that reads the tag ID by OCR, works out the issuing bank from the ID prefix to call the right API, and prefills KYC and vehicle checks from existing records.</div>
-      <div class="row"><b>Target:</b> Cut failed activations to 10 to 12%.</div>
+      <div class="row"><b>Problem:</b> FASTag activation ran through a Google Form and often failed at handover, leaving buyers paying double tolls.</div>
+      <div class="row"><b>What I did:</b> Brought activation into the RM app: OCR reads the tag ID, the issuing bank is detected from the ID prefix, and KYC and vehicle checks are prefilled from existing records.</div>
+      <div class="row win"><b>Result:</b> Activation conversion up 18%, turnaround down 75%, related support tickets down 40%.</div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Applied AI</span><span class="tag g">Voice bot</span>
+      <h3>Humanised calling bot instead of IVR</h3>
+      <div class="row"><b>Problem:</b> IVR qualified only a small share of marketing leads, and agents spent time on routine visit confirmation calls.</div>
+      <div class="row"><b>What I defined:</b> A conversational bot for lead qualification, dormant lead re-engagement and test-drive confirmation, reminders and rescheduling, with handoff to an agent when needed, rolled out as a city-level A/B test against IVR.</div>
     </div>
 
     <div class="card">
       <span class="tag">Sales CRM</span>
       <h3>"My View" for sales team leads</h3>
-      <div class="row"><b>Problem:</b> Team leads tracked work in spreadsheets, and about 60% of leads had follow-up adherence below 25%.</div>
-      <div class="row"><b>What I specced:</b> A summary dashboard and lead view inside the CRM with team stats (today, yesterday, month to date), rich filters, global search, and single or bulk reassignment with an audit trail. Leads move to a buddy automatically when an agent is on a week off.</div>
-      <div class="row"><b>Target:</b> Follow-up adherence up to 50% or more.</div>
+      <div class="row"><b>Problem:</b> Team leads tracked follow-ups in spreadsheets, and follow-up adherence was low.</div>
+      <div class="row"><b>What I designed:</b> A summary dashboard and lead view inside the CRM with team stats, follow-up adherence tracking, rich filters, global search, and single or bulk reassignment with an audit trail. Leads move to a buddy automatically when an agent is on a week off.</div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Customer experience</span>
+      <h3>Showroom queue and traffic management</h3>
+      <div class="row"><b>Problem:</b> The busiest hubs had long, unstructured waits, especially at weekends.</div>
+      <div class="row"><b>What I proposed:</b> Kiosk check-in with a digital queue, bot calls to confirm the next three customers are present, QR codes to browse live stock and shortlist cars while waiting, and QR self-serve FAQs.</div>
     </div>
 
     <div class="card">
@@ -234,16 +293,63 @@
       <h3>Named account manager after every visit</h3>
       <div class="row"><b>Problem:</b> After a visit, two or three different agents called each customer, so customers didn't know who to call back.</div>
       <div class="row"><b>What I specced:</b> A key account manager is assigned while the visit is being closed, the customer gets their name and number on WhatsApp, and the manager is shown on every deal.</div>
-      <div class="row"><b>Measured by:</b> Call pickup rate, milestone completion and post-visit feedback.</div>
     </div>
 
     <div class="card">
       <span class="tag">Data</span>
       <h3>Car-level test drive feedback</h3>
-      <div class="row"><b>Problem:</b> About 30% of visits include test drives of several cars, but feedback was captured as one free-text comment.</div>
-      <div class="row"><b>What I did:</b> Compared two approaches, a required per-car form and recorded conversations processed with GPT, weighing cost, adherence, data quality and customer comfort. The feedback feeds refurb, pricing and closure teams.</div>
+      <div class="row"><b>Problem:</b> Many visits include test drives of several cars, but feedback was captured as one free-text comment.</div>
+      <div class="row"><b>What I did:</b> Compared a required per-car form against recorded conversations processed with GPT, weighing cost, adherence, data quality and customer comfort. The feedback feeds refurb, pricing and closure teams.</div>
     </div>
 
+  </div>
+</div></section>
+
+<!-- EXPERIENCE -->
+<section id="experience"><div class="wrap">
+  <h2>Experience</h2>
+  <p class="sub">From EdTech SaaS to co-founding a startup to lending and AI.</p>
+  <div class="timeline">
+    <div class="job">
+      <h3>Skeps · Product Manager, Risk &amp; Lending</h3>
+      <div class="meta">Gurugram · Dec 2025 - Present</div>
+      <ul>
+        <li>Led Expedia's checkout credit card journey with Credit One Bank: 200K applications and 140K approvals in two months</li>
+        <li>AI agents for merchant underwriting: 60 to 8 minutes turnaround</li>
+        <li>FCC Finance approval rate from 8% to 35% in three months</li>
+        <li>HomePro Australia from discovery to production in four months</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Spinny · Product Manager, Internal Tools</h3>
+      <div class="meta">Gurugram · Apr 2025 - Nov 2025</div>
+      <ul>
+        <li>AI-powered CRM for 433 sales users: 10% lift in lead-to-closure conversion</li>
+        <li>Extended Warranty attach rate from 24.7% to 31.6%</li>
+        <li>FASTag activation: conversion up 18%, turnaround down 75%, tickets down 40%</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Habitat (Sheshsuki Automations) · Co-founder, Product</h3>
+      <div class="meta">Bengaluru · Jul 2023 - Mar 2025</div>
+      <ul>
+        <li>Built a smart-community platform from 0 to 1: 13 residential societies, about 5,800 potential users</li>
+        <li>Led 8 engineers and 2 designers; grew from home automation into society management (visitor approvals, notices, parking, amenity booking)</li>
+        <li>Activation up 60%, organic growth up 30%, 98% retention across pilot societies</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>SBN Technologies · Product Manager</h3>
+      <div class="meta">Jaipur · Jun 2021 - Jul 2023</div>
+      <ul>
+        <li>Managed VKaksha, a paid EdTech SaaS platform for 60 institutions and about 55,000 students</li>
+        <li>Engagement up 20%, institutional sign-ups up 30%, usage up 15%, churn down 25%</li>
+      </ul>
+    </div>
+    <div class="job" style="padding-bottom:0">
+      <h3>Indian Institute of Technology Jammu · B.Tech., Electrical Engineering</h3>
+      <div class="meta">2017 - 2021</div>
+    </div>
   </div>
 </div></section>
 
@@ -252,27 +358,37 @@
   <h2>How I work</h2>
   <p class="sub">Product thinking, explained simply, backed by hands-on technical depth.</p>
   <div class="skills">
-    <div class="skill"><b>Product management</b><span>PRDs, acceptance criteria, Jira and Confluence, stakeholder alignment</span></div>
-    <div class="skill"><b>API integrations</b><span>REST and SOAP, Postman, cURL, OAuth, payload and spec reviews</span></div>
-    <div class="skill"><b>Lending domain</b><span>Loan origination, credit bureaus, KYC, BECS and Australian payment rails</span></div>
-    <div class="skill"><b>Prototyping</b><span>Clickable HTML prototypes with mock APIs to de-risk decisions early</span></div>
-    <div class="skill"><b>Applied AI</b><span>GPT-4o summaries and assistants, prompt design, token cost models, voice bots</span></div>
-    <div class="skill"><b>UX and copy</b><span>Journey design, error states and plain-language UI copy</span></div>
-    <div class="skill"><b>Vendor evaluation</b><span>Side by side comparisons with real-world testing, not just feature lists</span></div>
+    <div class="skill"><b>Product</b><span>Strategy, discovery, roadmaps, PRDs, prioritisation, user research, go-to-market</span></div>
+    <div class="skill"><b>Fintech and lending</b><span>LOS, credit risk, merchant underwriting, decisioning, risk rules, payment operations</span></div>
+    <div class="skill"><b>AI and automation</b><span>AI agents, LLM integration, speech-to-text, AI summarisation, RAG, workflow automation</span></div>
+    <div class="skill"><b>Integrations</b><span>Credit bureau, fraud, income verification, REST and SOAP APIs, webhooks, Postman</span></div>
+    <div class="skill"><b>Data</b><span>SQL, Python, Mixpanel, Google Analytics, Looker, Power BI</span></div>
+    <div class="skill"><b>Design and delivery</b><span>Figma, clickable prototypes, Agile, sprint planning, cross-functional delivery</span></div>
+  </div>
+</div></section>
+
+<!-- PUBLICATION -->
+<section id="research"><div class="wrap">
+  <h2>Research</h2>
+  <div class="pub">
+    <span class="tag">IEEE TNNLS · Q1 · 2026</span>
+    <h3>Fractional Gradient Descent With Matrix Stepsizes for Non-Convex Optimization</h3>
+    <p>Alokendu Mazumder, Keshav Vyas, Punit Rathore</p>
+    <p>IEEE Transactions on Neural Networks and Learning Systems, Vol. 37, Issue 6, pp. 2688-2699 (2026)</p>
+    <p><a href="https://ieeexplore.ieee.org/document/11298544" target="_blank" rel="noopener">Read on IEEE Xplore ↗</a> · DOI 10.1109/TNNLS.2025.3637535</p>
   </div>
 </div></section>
 
 <!-- CONTACT -->
 <section id="contact" class="contact"><div class="wrap">
   <h2>Let's talk</h2>
-  <p class="sub">Open to conversations about lending, embedded finance and product roles.</p>
+  <p class="sub" style="margin-left:auto;margin-right:auto">Open to conversations about lending, embedded finance, AI and product roles. Based in Gurugram, India.</p>
   <div class="cta">
-    <!-- TODO: replace with your real details -->
     <a class="btn p" href="mailto:keshavvyas1299@gmail.com">keshavvyas1299@gmail.com</a>
     <a class="btn s" href="https://www.linkedin.com/in/keshav-vyas-iitj2017" target="_blank" rel="noopener">LinkedIn ↗</a>
   </div>
 </div></section>
 
-<footer>© 2026 Keshav. Prototypes use mock data only.</footer>
+<footer>© 2026 Keshav Vyas. The prototype uses mock data only.</footer>
 </body>
 </html>
